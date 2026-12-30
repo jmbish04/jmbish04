@@ -1,41 +1,39 @@
 # Hi, I'm Justin
 
-I'm a product manager who builds. I find the thing that is stuck, work out why with the people who use it, and ship the fix.
+I am a product manager. I build the first working version myself.
 
-I spent more than 12 years at Google. I designed, coded and launched five internal web applications on my own, and adoption grew 300%. A working version I built became the case for a funded team of 86+ people. In 2025 I rebuilt a 12-year-old reporting pipeline as a production data warehouse. Then I added cost forecasting and anomaly detection over $1B+ of yearly vendor spend.
+At Google I wrote five apps on my own, and the company then funded a team of 86+ people to build the full platform. Now I build tools that control AI costs, run AI agents and answer questions about public data.
 
-Now I build with AI agents every day, mostly in Claude Code. These are the projects I spend the most time on.
+**See my work: [projects.m-bishop.com](https://projects.m-bishop.com)**
 
-## What I'm building
+## What I build now
 
-### Colby Maestro: a control room for AI agents
+I design and build these alone, mostly with Claude Code. They have no customers. I am the main user, so I see each failure and each cost myself.
 
-When several agents work at the same time, they overwrite each other and nobody knows what is done. Maestro gives every job an owner, a plan, a token estimate and a written record. It tracks about 6,900 issues across 58 projects.
+### [Core Guardian](https://projects.m-bishop.com/projects/core-guardian): a budget for AI
 
-*TypeScript, Postgres, MCP*
-
-### Core Guardian: a budget for AI
-
-It started with a cloud bill I could not explain. Now my AI calls go through one service that picks the model, records the cost, enforces a budget and can stop the spending.
+On one invoice, 2 lines made 99.5% of my usage cost. Now my AI calls go through one service that picks the model, records the cost and stops a project at its budget.
 
 *TypeScript, Cloudflare Workers, D1*
 
-### Core Remodel: one place for a home renovation
+### [Colby Maestro](https://projects.m-bishop.com/projects/colby-maestro): a control room for AI agents
 
-Contractors, designers and homeowners look at the same rooms, materials and decisions. The house is a 3D model that runs in the browser, so they can walk through it, open the doors and try different finishes.
+When several AI agents work at the same time, they overwrite each other and nobody knows what is done. Maestro gives every job one owner and a budget, and closes it only with proof.
 
-*Astro, React, Blender, Cloudflare Workers*
+*TypeScript, Postgres, MCP*
 
-### SG Data: questions about Singapore's public data
+### [SG Data](https://projects.m-bishop.com/projects/sg-data): questions about Singapore's public data
 
-A data platform with more than 985,000 public housing resales and an AI analyst on top. Each answer shows its limits next to the number, because a figure without them looks more certain than it is.
+An AI analyst answers questions about more than 985,000 public housing resales. Each answer shows its limits next to the number.
 
 *Python, Postgres and PostGIS, FastAPI*
 
-The code for these four is private for now. I'm happy to walk you through any of them.
+I also built [Core Remodel](https://projects.m-bishop.com/projects/core-remodel): my home renovation, as a 3D house in the browser.
+
+The code for these four is private, and I am happy to show you the products.
 
 ## Say hello
 
-I'm looking for my next product role in AI, data or developer platforms. I live in San Francisco and work best remote or light hybrid.
+I am looking for my next product manager role: AI products, data products or developer tools. That includes teams that serve the public, like government services and education technology. I live in San Francisco and want remote or light hybrid work.
 
-[LinkedIn](https://www.linkedin.com/in/justin-bishop-sf)
+[Message me on LinkedIn](https://www.linkedin.com/in/justin-bishop-sf)
